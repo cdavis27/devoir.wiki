@@ -6,6 +6,6 @@
 - Skyler Mitchell; Github: sm-github
 - Brent
 - Brady Kelley (Email: bradyjkelley at gmail; Github: vnom2112)
-- Adam Nelson
+- Adam Nelson (Email: togic8 at gmail; Github: togic8)
 - Yang, Seunghee (Email: yangseung0105@gmail.com; Github: apple313)
 - Cory Kirkland
