@@ -1,5 +1,9 @@
 # Devoir Project Wiki
 
+### Meeting #1: Brainstorming Session
+- Follow [this link](http://whenisgood.net/gwdq5zn) to tell everyone which times work for you!
+- Follow [this link](http://whenisgood.net/gwdq5zn/results/5bqkw85) to see what time is good for others!
+
 ### Team Members
 - Candice
 - Alan Dayton (Email: alan.dayton.1@gmail.com; Github: adayton1)
