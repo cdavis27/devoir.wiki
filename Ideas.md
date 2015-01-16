@@ -14,6 +14,7 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * Client user can log into
    * Input iCal feeds
    * Check off imported items
+   * Tablet versions?
 
 **Framework:**
    * Native
