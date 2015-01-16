@@ -5,7 +5,7 @@
 - Follow [this link](http://whenisgood.net/gwdq5zn/results/5bqkw85) to see what time is good for others!
 
 ### Team Members
-- Candice
+- Candice (Email: candicedavis222@gmail.com)
 - Alan Dayton (Email: alan.dayton.1@gmail.com; Github: adayton1)
 - Skyler Mitchell; Github: sm-github
 - Brent
