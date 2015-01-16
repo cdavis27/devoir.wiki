@@ -1,5 +1,3 @@
-# Team Members
-
 * Candice Davis
 * Alan Dayton 
 * Skyler Mitchell
