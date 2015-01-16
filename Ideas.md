@@ -26,6 +26,9 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * Simple Clean
    * Focused on just a few features
 
+**Android Specific Resources**
+   * [Google OAuth](https://developers.google.com/+/mobile/android/sign-in)
+
 
 ##Web Page##
    * Same as mobile apps
