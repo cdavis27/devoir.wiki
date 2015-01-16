@@ -29,6 +29,9 @@ Everything on this page is subject to change.  If you have more ideas either imp
 **Android Specific Resources**
    * [Google OAuth](https://developers.google.com/+/mobile/android/sign-in)
 
+**iOS Specific Resources**
+   * [Google OAuth](https://developers.google.com/+/mobile/ios/sign-in)
+
 
 ##Web Page##
    * Same as mobile apps
