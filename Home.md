@@ -13,3 +13,24 @@
 - Adam Nelson (Email: togic8 at gmail; Github: togic8)
 - Yang, Seunghee (Email: yangseung0105@gmail.com; Github: apple313)
 - Cory Kirkland (Email: cjkirk09@gmail.com; Github: cjkirk09)
+
+### Groups
+
+**server:**
+* Alan
+* Skyler
+* Seunghee
+
+**Website:**
+* Seunghee
+* Brent
+* Cory
+
+**Android:**
+* Brady
+* Adam
+
+iOS:
+* Candice
+* Brent
+* Cory
