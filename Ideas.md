@@ -16,7 +16,7 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * Client user can log into
    * Input iCal feeds
    * Check off imported items
-   * Tablet versions?
+   * Tablet versions? For Android, it would be really simple since all you would need to do is add an additional layout file.
 
 **Framework:**
    * Native
