@@ -16,21 +16,21 @@
 
 ### Groups
 
-**server:**
+**server**
 * Alan
 * Skyler
 * Seunghee
 
-**Website:**
+**Website**
 * Seunghee
 * Brent
 * Cory
 
-**Android:**
+**Android**
 * Brady
 * Adam
 
-iOS:
+**iOS**
 * Candice
 * Brent
 * Cory
