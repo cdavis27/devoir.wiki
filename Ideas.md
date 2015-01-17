@@ -3,10 +3,11 @@
 Everything on this page is subject to change.  If you have more ideas either implementation details or otherwise place them here.
 
 ##Server##
-   * Handle iCal processing
+   * Handle iCal processing (Skylar found an ical module for Node.js)
    * Data storage - non-sql (MongoDB or something similar)
    * Authentication?
-   * REST API - if we are going to send json, I say we use Node.js or something like that 
+   * REST API - if we are going to send json, I say we use Node.js or something like that
+   * Digital Ocean, Amazon, Azure? 
 
 
 ##Mobile Apps##
@@ -46,3 +47,12 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * Add Name to iCal feed when importing (for example, give it a name that you want to show up with the items when displayed such as "CS 428")
    * View all items from all imported feeds, but also be able to filter down so only one feed shows when desired. (For example, I may want to only see the items from "CS 428" feed that are due tomorrow)
    * ability to add calender that isn't in learning suite, seeing as many classes don't use it, This could provide a framework for the calender seeing as most calenders from other web pages are not iCalenders
+   * Be able to check off items. Perhaps have different states (todo, in progress, completed, missed but can still get credit, missed but can't make up. Perhaps be able to narrow view to only one of these states.
+
+##Views
+* Agenda (list)
+* Next day
+* Next three days
+* Next week
+* Next month
+* Calendar view
