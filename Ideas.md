@@ -5,6 +5,7 @@ Everything on this page is subject to change.  If you have more ideas either imp
 ##Server##
    * Handle iCal processing (Skylar found an ical module for Node.js)
    * Data storage - non-sql (MongoDB or something similar)
+   * Only would really need two tables - one with user id, feed url, and name. The other would have a UID for each assignment, some kind of state, and any other information we might want to include. 
    * Authentication?
    * REST API - if we are going to send json, I say we use Node.js or something like that
    * Digital Ocean, Amazon, Azure? 
@@ -50,6 +51,10 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * Be able to check off items. Perhaps have different states (todo, in progress, completed, missed but can still get credit, missed but can't make up. Perhaps be able to narrow view to only one of these states.
   * ability to set priority levels on different assignments (low, medium, high) and the option to sort based on priority level
   * add/attach notes about an assignment
+  * be able to add items to a calender from the app itself
+  * notifications
+  * be able to attach a specific time for when an assignment is due (I think the iCal feed only includes a date)
+  * be able to sync across devices
 
 ##Views
 * Agenda (list)
