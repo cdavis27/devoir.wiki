@@ -48,6 +48,8 @@ Everything on this page is subject to change.  If you have more ideas either imp
    * View all items from all imported feeds, but also be able to filter down so only one feed shows when desired. (For example, I may want to only see the items from "CS 428" feed that are due tomorrow)
    * ability to add calender that isn't in learning suite, seeing as many classes don't use it, This could provide a framework for the calender seeing as most calenders from other web pages are not iCalenders
    * Be able to check off items. Perhaps have different states (todo, in progress, completed, missed but can still get credit, missed but can't make up. Perhaps be able to narrow view to only one of these states.
+  * ability to set priority levels on different assignments (low, medium, high) and the option to sort based on priority level
+  * add/attach notes about an assignment
 
 ##Views
 * Agenda (list)
