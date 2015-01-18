@@ -25,7 +25,6 @@ What we want:
 - * 15) Due datetime for manually added events/tasks
 - 16) Good UX (Don't suck)
 - 17) Event/Task sync
-
 - * = required (first iteration)
 
 ##Server##
