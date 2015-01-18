@@ -5,24 +5,24 @@ Everything on this page is subject to change.  If you have more ideas either imp
 ##What We Want##
 What we want:
 - 1) Incorporate Canvas
-- *2) Add our own tasks (things)
+- * 2) Add our own tasks (things)
 - 	- name
 - 	- description
 - 	- due datetime
 - 	- parent calendar
-- *3) mark off tasks as complete
+- * 3) mark off tasks as complete
 - 4) Flag if tasks is past due
 - 5) priority flags
 - 6) reminder (push notifications)
-- *7) Sorting options (by date, by class, etc.)
+- * 7) Sorting options (by date, by class, etc.)
 - 8) Color coded events
 - 9) Marking tasks as insignificant (hiding tasks)
-- *10) Deleting class feed/events
+- * 10) Deleting class feed/events
 - 11) Two views - agenda & calendar
-- *12) Naming feeds i.e. 'CS 428'
+- * 12) Naming feeds i.e. 'CS 428'
 - 13) Allow user to edit dates? If so is the feed info more important?
 - 14) Attach notes to assignments
-- *15) Due datetime for manually added events/tasks
+- * 15) Due datetime for manually added events/tasks
 - 16) Good UX (Don't suck)
 - 17) Event/Task sync
 
