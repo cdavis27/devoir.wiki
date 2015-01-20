@@ -17,12 +17,12 @@ PUT /users/{userID}
 Parameters: userID, username, password, email   
 Updates the specified user   
 
-POST /login
-Parameters: username, password
-Logs in a user
+POST /login   
+Parameters: username, password   
+Logs in a user   
 
-POST /logout
-Logs out the user
+POST /logout   
+Logs out the user   
 
 ##Calendars
 GET /calendars   
