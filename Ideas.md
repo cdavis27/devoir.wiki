@@ -62,7 +62,7 @@ What we want:
 
 ##Web Page##
    * Google Oauth (Also, our own authentication if time allows)
-   * Design Mockup
+   * [Design Mockup] (https://docs.google.com/presentation/d/1bpRhcB4Mw9wdQlRtNLd1vTsPi7I7QuIa5Kzl8l3eL58/edit#slide=id.g6cc7ff1d4_028)
 
 **Framework:**
    * HTML, Javascript, AngularJs
