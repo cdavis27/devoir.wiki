@@ -61,11 +61,11 @@ What we want:
 
 
 ##Web Page##
-   * Same as mobile apps
+   * Google Oauth (Also, our own authentication if time allows)
+   * Design Mockup
 
 **Framework:**
-   * AngularJs
-   * PHP
+   * HTML, Javascript, AngularJs
 
 
 ##Features##
