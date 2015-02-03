@@ -1,8 +1,8 @@
 # Devoir Project Wiki
 
-### When Is Good (1/20/2015 - 1/24/2015)
-- [Mark your availability here.](http://whenisgood.net/7ceq287)
-- [See others' responses here.](http://whenisgood.net/7ceq287/results/kgyirhs)
+### When Is Good (2/04/2015 - 2/08/2015)
+- [Mark your availability here.](http://whenisgood.net/zf4ndzc)
+- [See others' responses here.](http://whenisgood.net/zf4ndzc/results/48f9phr)
 
 ### Groups
 
